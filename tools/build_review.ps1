@@ -8,8 +8,8 @@ param(
     [string]$Device,
     [string]$ImpactModelDirectory,
     [switch]$Offline,
-    [int]$VersionCode = 3336,
-    [string]$VersionName = '0.33.0-review.36'
+    [int]$VersionCode = 3400,
+    [string]$VersionName = '0.34.0-review'
 )
 $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot -Parent

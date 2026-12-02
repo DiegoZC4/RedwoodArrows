@@ -61,5 +61,7 @@ jobs:
           set -euo pipefail
           version=$(python3 -c 'import xml.etree.ElementTree as E; print(E.parse("AndroidManifest.xml").getroot().get("{http://schemas.android.com/apk/res/android}versionName").split("-")[0])')
           test "$GITHUB_REF_NAME" = "v$version"
-          (cd build/beta && sha256sum RedwoodArrows.apk > SHA256SUMS.txt)
-          gh release create "$GITHUB_REF_NAME" build/beta/RedwoodArrows.apk build/beta/SHA256SUMS.txt --title "Redwood Arrows $version" --notes "Experimental Android app. Install over your existing app; do not uninstall. Your sign-in and saved groupings stay in place. See UPDATING.md for the permanent download instructions." --latest
+          python3 tools/prepare_review_unsigned.py
+          cp build/cadence-handoff/RedwoodReview-signing-kit.zip build/beta/
+          (cd build/beta && sha256sum RedwoodArrows.apk RedwoodReview-signing-kit.zip > SHA256SUMS.txt)
+          gh release create "$GITHUB_REF_NAME" build/beta/RedwoodArrows.apk build/beta/RedwoodReview-signing-kit.zip build/beta/SHA256SUMS.txt --title "Redwood Arrows $version" --notes "Install RedwoodArrows.apk over Redwood Arrows; do not uninstall. Sign-in and offline data stay in place. For the separate Redwood Review app, use RedwoodReview.apk only when it is listed. The ZIP is a maintainer signing kit, not a phone installer. [Updating Redwood Review](https://github.com/DiegoZC4/RedwoodArrows/blob/$GITHUB_REF_NAME/REVIEW_UPDATE.md)." --latest

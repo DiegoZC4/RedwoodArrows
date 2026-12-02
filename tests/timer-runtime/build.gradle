@@ -1,0 +1,22 @@
+// Optional JVM Android runtime tests. None of these libraries go into the app APK.
+plugins { id 'com.android.application' version '8.13.0' }
+android {
+    namespace 'org.redwoodarrows'
+    compileSdk 34
+    buildToolsVersion '35.0.0'
+    defaultConfig { applicationId 'org.redwoodarrows'; minSdk 31; targetSdk 34 }
+    sourceSets.main {
+        manifest.srcFile '../../AndroidManifest.xml'
+        java.srcDirs = ['../../src']
+        res.srcDirs = ['../../res']
+    }
+    testOptions.unitTests {
+        includeAndroidResources = true
+        all { systemProperty 'robolectric.dependency.repo.url', 'https://repo.maven.apache.org/maven2' }
+    }
+}
+dependencies {
+    implementation files('../../deps/annotation.jar','../../deps/arcore.jar','../../deps/opencv.jar','../../deps/commons-math3.jar')
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.robolectric:robolectric:4.16.1'
+}

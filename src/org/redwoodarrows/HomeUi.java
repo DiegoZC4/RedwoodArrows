@@ -30,6 +30,7 @@ final class HomeUi {
         a.shell("Your progress");a.root.removeView(a.heading);
         LinearLayout header=a.row();header.setGravity(Gravity.CENTER_VERTICAL);
         header.addView(a.heading,new LinearLayout.LayoutParams(0,-2,1));
+        PracticeTimerActivity.addShortcut(a, header);
         ImageButton menu=icon(a,"ellipsis-vertical","More",a::homeMenu);menu.setTag("home-menu");header.addView(menu,new LinearLayout.LayoutParams(a.dp(48),a.dp(48)));a.add(a.root,header);
         if(SyncRuntime.enabled(a)){a.syncStatus=a.text(a.syncLabel(),12,MainActivity.MUTED);a.syncStatus.setTag("shared-library");a.syncStatus.setMinHeight(a.dp(36));a.syncStatus.setGravity(Gravity.CENTER_VERTICAL);a.syncStatus.setOnClickListener(v->new SyncUi(a).show());a.add(a.root,a.syncStatus);a.refreshSync();}
         a.add(a.root,LibraryFilters.labeled(a,"Shooter",LibraryFilters.shooter(a,"overview-shooter-filter",a::showOverview)));

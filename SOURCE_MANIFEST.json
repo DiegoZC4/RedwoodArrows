@@ -7,8 +7,8 @@
     },
     {
       "path": ".github/workflows/beta.yml",
-      "bytes": 3080,
-      "sha256": "eb76161ff1a2bf267815047d3420e4afc63207be1bbf45121f651b48934f9127"
+      "bytes": 3455,
+      "sha256": "aa561a95f3cb9fae3315dcdb6829230dfbea04f4b696427c8545fe7080205a43"
     },
     {
       "path": ".github/workflows/review-tests.yml",
@@ -22,8 +22,8 @@
     },
     {
       "path": "AndroidManifest.xml",
-      "bytes": 2372,
-      "sha256": "913140b05e8705706063ab5678a1acdb37619b0e4086de13902ddf79c55e014a"
+      "bytes": 3302,
+      "sha256": "dbc6ea1f83499c7265b93be676e8058c3ff3b2b0225b91bd6b589381202cf63d"
     },
     {
       "path": "DEPENDENCIES.lock.json",
@@ -37,8 +37,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 17845,
-      "sha256": "2babb9a725d22b92425086522a20ee8bff6f5705b4c5c43eb0dac5310b4d9a7c"
+      "bytes": 19523,
+      "sha256": "c6332585d9d3871d61a49a405932849a3e101071e99bed5815a7c9ca30d72881"
     },
     {
       "path": "REVIEW_TRAINING_20261031.json",
@@ -46,9 +46,14 @@
       "sha256": "b949008e9831fb621ceaa49661a0774052eb193857f0bbef6e4676af43b3542b"
     },
     {
+      "path": "REVIEW_UPDATE.md",
+      "bytes": 1683,
+      "sha256": "d5c971302c8262fff40ac0391db45819193993acb7c66d432cdbf74814b8ae72"
+    },
+    {
       "path": "SHARING_WITH_DIEGO.md",
-      "bytes": 6922,
-      "sha256": "6e061611258ca211a2e12eff5a3fa4f5f367e7c79fec2241f8153fc583e8812d"
+      "bytes": 7416,
+      "sha256": "9e4ac0c6152cde1d46ede49de324511b883c151a174f511d437b0f9e6698f9ab"
     },
     {
       "path": "THIRD_PARTY.md",
@@ -62,8 +67,8 @@
     },
     {
       "path": "UPDATING.md",
-      "bytes": 1064,
-      "sha256": "374c40b1cfd11d0fe560dd79e5339669134f18b0b60d3b5854d8c019309236fe"
+      "bytes": 1281,
+      "sha256": "fb9e0ce08d26658123b73188d6d49c04f5a14260d1b0290700aedc83797a79ec"
     },
     {
       "path": "assets/hybrid/arrow-recognizer.onnx",
@@ -169,6 +174,11 @@
       "path": "res/drawable/ic_launcher.xml",
       "bytes": 810,
       "sha256": "3448dbbe567f40c65830c813b18d9755ecd5de44cfa34f7c09488aff18017ce4"
+    },
+    {
+      "path": "res/drawable/ic_practice_timer.xml",
+      "bytes": 478,
+      "sha256": "c73edc67f83c7abac7818db89dc8d31e130c7b10f9c21e7f87bacd1089b18475"
     },
     {
       "path": "res/drawable/review_camera.xml",
@@ -356,6 +366,11 @@
       "sha256": "18ae1d406ea58d5972264c446c4c656af05de80599df0cdd58cf69cdf1d18440"
     },
     {
+      "path": "src/org/redwoodarrows/CompetitionTiming.java",
+      "bytes": 2561,
+      "sha256": "2b9d8260ee1711ae654e63ee97cf50ebd19b15996e9bfad716492931a5ba8746"
+    },
+    {
       "path": "src/org/redwoodarrows/ConsistencyChart.java",
       "bytes": 14603,
       "sha256": "2a7b414050004ccbac3dc3d2ee06d0443c5e6a077f6b9113def251608e44e09c"
@@ -427,8 +442,8 @@
     },
     {
       "path": "src/org/redwoodarrows/HomeUi.java",
-      "bytes": 33726,
-      "sha256": "a80e15f1c9ae559168b46b6dee25e565c6e4ec81031e2b2eecc8235577ae8ca3"
+      "bytes": 33780,
+      "sha256": "a28c795d2e7fbd82ec977b33a3072b7989396dba9d63fe792ec76ea763dee59d"
     },
     {
       "path": "src/org/redwoodarrows/HybridVision.java",
@@ -439,6 +454,11 @@
       "path": "src/org/redwoodarrows/ImpactVision.java",
       "bytes": 8927,
       "sha256": "00cd072768c04f8be31f60983e005a00c90423bd104b28ab80a1beddc97d59d4"
+    },
+    {
+      "path": "src/org/redwoodarrows/IntervalClock.java",
+      "bytes": 2396,
+      "sha256": "4551c6c0ed42342cc03fa832396a55a4ddc236b98b698b9e392526560b4be9cc"
     },
     {
       "path": "src/org/redwoodarrows/LabelCoverage.java",
@@ -462,8 +482,8 @@
     },
     {
       "path": "src/org/redwoodarrows/MainActivity.java",
-      "bytes": 49976,
-      "sha256": "b8ab7378d10edc22a147a911a2e57d4abd174b8eb225845d62797ff50834fad3"
+      "bytes": 50023,
+      "sha256": "c3ddc640babc3936f0a5e89da2b0daa39df7fd7cf9044d0b06039bc0af89518e"
     },
     {
       "path": "src/org/redwoodarrows/MultiViewFusion.java",
@@ -529,6 +549,16 @@
       "path": "src/org/redwoodarrows/Practice.java",
       "bytes": 4886,
       "sha256": "a0ea435febd432f96b6c4eb8d1755321b13055d505898c47d0f5e08959fb9b58"
+    },
+    {
+      "path": "src/org/redwoodarrows/PracticeTimerActivity.java",
+      "bytes": 14770,
+      "sha256": "849758bb68340a2a9741359dfe0282746c44df08e538081be9d7e4daebca9a42"
+    },
+    {
+      "path": "src/org/redwoodarrows/PracticeTimerService.java",
+      "bytes": 5996,
+      "sha256": "c1b032cb65629ad03d366b390925dd05797b26d594fff43ab5c5d9eb1b793e43"
     },
     {
       "path": "src/org/redwoodarrows/PracticeUi.java",
@@ -721,6 +751,11 @@
       "sha256": "613119a8fc5a351fd10798cefd3f4e36cfb9d91f736120d14a87c4ec360aef4c"
     },
     {
+      "path": "src/org/redwoodarrows/TimerCues.java",
+      "bytes": 1569,
+      "sha256": "408412f25435564d1b472042c8b876aaa0c4864d4e26640019de0db607de4a97"
+    },
+    {
       "path": "src/org/redwoodarrows/TorchPolicy.java",
       "bytes": 3239,
       "sha256": "8a5ae5f22b465f27053be690d3625f99ef42c7c433a559bf4988f67288662923"
@@ -794,6 +829,11 @@
       "path": "tests/ImpactVisionDeviceProbe.java",
       "bytes": 1724,
       "sha256": "5bd1ec9a2326490a65c42c3c9592a0611a1210f980d30d17ba3ba341ad861b94"
+    },
+    {
+      "path": "tests/IntervalClockTest.java",
+      "bytes": 2569,
+      "sha256": "123080c82c4479d29ad0abc4013c0a1f707d440a5fa58dabaf5d51fae4d94849"
     },
     {
       "path": "tests/LibraryFilterTest.java",
@@ -931,6 +971,31 @@
       "sha256": "d53a6e2544eb06f25f0b69585034b90c064d56503a191c9cde51e288036d5346"
     },
     {
+      "path": "tests/timer-runtime/.gitignore",
+      "bytes": 26,
+      "sha256": "a8e036dc4164f02b9f4aa982b6f1a80761b250fb6a6729915b6caf010e6b3442"
+    },
+    {
+      "path": "tests/timer-runtime/build.gradle",
+      "bytes": 904,
+      "sha256": "ab0ebe707990059e0b9630f0901920b4f2c54c00cc737f276ecc1cf58ebc5871"
+    },
+    {
+      "path": "tests/timer-runtime/gradle.properties",
+      "bytes": 25,
+      "sha256": "dc0a9c12649cfa326f96f22f5acc5d94eebbd7839ae4aa2655b98346d67e7ddc"
+    },
+    {
+      "path": "tests/timer-runtime/settings.gradle",
+      "bytes": 204,
+      "sha256": "531c5701973694885e8cad334a464b6491767bfc7a6a588f371063b9d8789e40"
+    },
+    {
+      "path": "tests/timer-runtime/src/test/java/org/redwoodarrows/PracticeTimerRuntimeTest.java",
+      "bytes": 8527,
+      "sha256": "437e2b2b0b67e8a50a1a5ca29f147a40decb2252fae7c73ccc6065d6f9f581cb"
+    },
+    {
       "path": "tools/IMPACT_RECOVERY.md",
       "bytes": 7413,
       "sha256": "416d1b712d7110438d4460f3d2a04548a74864a20aa5a7b19478743022961a17"
@@ -947,8 +1012,8 @@
     },
     {
       "path": "tools/build_review.ps1",
-      "bytes": 8273,
-      "sha256": "ec532f43ea01d67c1db46c1aabb67aecf8c7f5598c28a6b2053346669650f272"
+      "bytes": 8270,
+      "sha256": "a3323688cf3372f33cf544f057ddb85a2cd28242cfea7b856c5c59fa6b9af215"
     },
     {
       "path": "tools/check_apk_budget.py",
@@ -996,9 +1061,19 @@
       "sha256": "9db737f214b9a01e80af8712f60e705ce61942963acabd338dd8136b8b79d4c7"
     },
     {
+      "path": "tools/prepare_review_unsigned.py",
+      "bytes": 3970,
+      "sha256": "8dd69ef98d32cbba34788da2c14fe3a7557e5da5e265db3aaa1962768394a985"
+    },
+    {
       "path": "tools/recover_impact.py",
       "bytes": 10745,
       "sha256": "579d7899b42b611acaa1e5a50b2c7c950344cddce3188870c58add9a6ee66e4c"
+    },
+    {
+      "path": "tools/sign_review_update.py",
+      "bytes": 4122,
+      "sha256": "2f9c9d6bcd77e298f0cbad9dd2f9be32202f663ae3947dc7a226b69abded66c5"
     },
     {
       "path": "tools/source_manifest.py",
@@ -1007,8 +1082,8 @@
     },
     {
       "path": "tools/test_sync.sh",
-      "bytes": 3506,
-      "sha256": "0436f83ba85351f220a30b10645feebdd28a567ec50b64523b1680362cb1c825"
+      "bytes": 3716,
+      "sha256": "683f19394029ea8f5f07eeafee9c92cbcfe76f0c6434404720671b66b891dfa7"
     },
     {
       "path": "tools/test_sync_windows.ps1",

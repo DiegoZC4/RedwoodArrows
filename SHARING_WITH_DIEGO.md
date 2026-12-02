@@ -74,6 +74,12 @@ Run the build once before adding `-Test -Adb <adb-path> -Device <serial>` so a
 local signing identity exists for the touch-test APK. A newly generated identity
 does not replace the private identity used for the supplied APK.
 Release checks for the original APK remain disabled in the Review package.
+For the 0.34 timer update, the same source builds both packages. On a Mac or
+Linux host with a freshly built original APK, `ANDROID_HOME=… python3 tools/prepare_review_unsigned.py`
+also produces an aligned **unsigned** Review APK. It is a signing handoff, not
+an installer. Sign it with the existing Review key and verify the certificate
+SHA-256 is `d9fd51dbec1985f92fc61c874205bd7c4c72b0c4998a862326510b265f6898bf`
+before distributing. Do not uninstall Review or substitute the original app's signer.
 The supplied APK uses the existing local Review signing identity. Never publish
 the signing key; rebuilding with a different key cannot update that installation
 in place. Source, installer and photos are different artifacts: private photos,
@@ -106,9 +112,9 @@ photos. On Windows, build device tests first, then run
 `tools/test_sync_windows.ps1 -Adb <adb> -Device <serial>`. The PHP runtime is a
 local test dependency, not part of the handoff or phone APK.
 
-The existing GitHub workflow still builds the original package. Do not create a
-version tag expecting it to publish Redwood Review. The supplied signed APK is
-the ready-to-install Review artifact; no GitHub release has been published.
+The GitHub workflow signs the original package and supplies a separate Review
+signing kit. Only a `RedwoodReview.apk` signed by the previous Review signer
+updates Review in place. See [the minimal handoff](REVIEW_UPDATE.md).
 
 ### macOS/Linux verification
 

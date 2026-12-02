@@ -4,7 +4,8 @@ This local source tree also contains **Redwood Review**, a separately installed
 app with the revised review UI and a separate shared Reviewed collection. See
 [SHARING_WITH_DIEGO.md](SHARING_WITH_DIEGO.md) for that build and its required
 server setup. The download link and original-library instructions below are for
-the original Redwood Arrows release, not the Review handoff APK.
+the original Redwood Arrows release. If your app is named **Redwood Review**,
+use [its separate update instructions](REVIEW_UPDATE.md).
 
 **[Download the latest Android app](https://github.com/DiegoZC4/RedwoodArrows/releases/latest/download/RedwoodArrows.apk)** · [Release notes](https://github.com/DiegoZC4/RedwoodArrows/releases/latest)
 
@@ -28,6 +29,24 @@ calibration, shooter, practice context and estimated 2D positions save on the
 phone first. Optional authenticated sync shares the same private library on
 diegozc.com. Signing in does not assign the photographed end to that account:
 choose the actual shooter separately.
+
+**Practice timer** (Home or Photos → **Timer**, from 0.34): **Repeat** starts at one minute,
+with the first reminder after a full interval. Set 5–600 seconds and choose **Vibrate** (default),
+**Beep**, or **Both**; **Test cue** previews that choice. Settings stay on this phone. The timer
+works offline and is designed to keep time with the screen locked. Stop it in the app or from its
+silent ongoing notification. If Android hides notifications, use the in-app Stop button.
+Repeated reminders end after two hours and never count as shots or change a grouping.
+
+**End clock** is a separate, one-shot countdown for an entire qualification end. The offline
+**Competition timing** reference distinguishes [USA Archery outdoor qualification](https://www.usarchery.org/resources/2026-transition-to-outdoor-judge-webinar-presentation-slide-deck-180326094429.pdf#page=5),
+[World Archery target timing (§11.2)](https://extranet.worldarchery.sport/documents/index.php/Rules/Rule_Book_versions/2026-08-15/EN/EN-Book_3_-_2026-08_15_Version.pdf#page=16),
+and [NFAA field-event procedures](https://nfaausa.com/events/national-tournaments/nfaa-outdoor-national-field-championships-2026).
+Use official event timing and range commands; a personal reminder is not a range signal.
+
+The pure scheduling checks run with `bash tools/test_sync.sh`. To exercise the actual
+timer activity, foreground service, notification and output routing in a simulated Android 14
+runtime, run `gradle -p tests/timer-runtime testDebugUnitTest` (Gradle 8.14, JDK 17 and the
+Android SDK). Test dependencies are not packaged in either app.
 
 **Take photo** opens an ordinary in-app camera; it does not require ARCore,
 motion tracking, a sweep, or arrow detection. It includes an automatic continuous

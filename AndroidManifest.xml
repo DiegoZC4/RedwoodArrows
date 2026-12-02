@@ -1,9 +1,14 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="org.redwoodarrows" android:versionCode="33" android:versionName="0.33.0-precise-dots">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="org.redwoodarrows" android:versionCode="34" android:versionName="0.34.0">
     <uses-sdk android:minSdkVersion="31" android:targetSdkVersion="34" />
     <uses-permission android:name="android.permission.CAMERA" />
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <uses-feature android:name="android.hardware.camera.ar" android:required="false" />
     <uses-feature android:name="android.hardware.camera" android:required="false" />
     <queries>
@@ -14,6 +19,10 @@
     <application android:name=".SyncRuntime" android:label="Redwood Arrows" android:icon="@drawable/ic_launcher" android:theme="@android:style/Theme.Material.Light.NoActionBar" android:allowBackup="false" android:extractNativeLibs="true" android:debuggable="true" android:usesCleartextTraffic="false" android:supportsRtl="true">
         <service android:name=".SyncJobs" android:permission="android.permission.BIND_JOB_SERVICE" android:exported="true" />
         <service android:name=".PhotoDetectionJobs" android:permission="android.permission.BIND_JOB_SERVICE" android:exported="true" />
+        <activity android:name=".PracticeTimerActivity" android:label="Practice timer" android:exported="false" android:launchMode="singleTop"/>
+        <service android:name=".PracticeTimerService" android:foregroundServiceType="specialUse" android:exported="false" android:stopWithTask="true">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User-started, time-limited offline interval timer with optional audio or vibration while the screen is locked; ongoing notification has a Stop action."/>
+        </service>
         <meta-data android:name="com.google.ar.core" android:value="optional" />
         <meta-data android:name="com.google.ar.core.min_apk_version" android:value="261960000" />
         <activity android:name="com.google.ar.core.InstallActivity" android:configChanges="keyboardHidden|orientation|screenSize" android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTop" android:theme="@android:style/Theme.Material.Light.Dialog.Alert" />
